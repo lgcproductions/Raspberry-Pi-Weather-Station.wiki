@@ -6,6 +6,6 @@
 | :---: |
 | [**0.1**] |
 
-[Welcome to the wiki!] (https://github.com/lgcproductions/GH-Automatic-Watering-System/wiki)
+[Welcome to the wiki!] (https://github.com/lgcproductions/Raspberry-Pi-Weather-Station/wiki)
 
 # **Build Instructions**
